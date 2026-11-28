@@ -42,7 +42,7 @@ class Broadcaster:
             # Split the message into parts to get the information
             info = msg.split("|")
             # Skip the broadcast of this socket
-            if len(info) == 4 and info[0] == "!LOL" and info[1] == host.name:
+            if len(info) == 4 and info[0] == "BCAST" and info[1] == host.name:
                 continue
 
             peer_name = info[1]
@@ -66,7 +66,7 @@ class Broadcaster:
         print(f"[*] Listening on TCP port {tcp_port}.")
         while True:
             # Make the message and encode it to bytes
-            msg = f"!LOL|{host.name}|{tcp_port}|{host.state}".encode(c.FORMAT)
+            msg = f"BCAST|{host.name}|{tcp_port}|{host.state}".encode(c.FORMAT)
             # The variable addr holds IP limits (defalt = 255.255.255.255) and the PORT that the others are listening to
             addr = (bcast, c.PORT)
             # Send the message and the adress
