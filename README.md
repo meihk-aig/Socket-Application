@@ -18,4 +18,5 @@
 - /status <online|away> : Chỉnh trạng thái hoạt động của bản thân thành online hoặc away
 - /chat \<name\> : Kết nối và gửi tin nhắn tới người khác trong mạng
 - \<any text\> : Gửi tin nhắn đến người đang kết nối
+- /send \<file path\>: Gửi trong đường dẫn đến người trong cuộc trò chuyện, file đến sẽ được chứa trong thư mục downloads
 - /leave : Thoát khỏi cuộc trò chuyện hiện tại
