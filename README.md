@@ -1,5 +1,8 @@
-# Socket-Application
-Đồ án xây dụng một ứng dụng nhắn tin trong mạng WLAN
+# Đồ án xây dụng một ứng dụng nhắn tin trong mạng WLAN
+
+## Module yêu cầu:
+- Cần cài đặt module "prompt_toolkit"
+- Câu lệnh: pip install prompt_toolkit
 
 ## Cách chạy code:
 ### Các cờ:
